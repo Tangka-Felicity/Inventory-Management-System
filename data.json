@@ -1,0 +1,85 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "BP machine",
+      "category": "Electronics",
+      "quantity": 4,
+      "borrowed": 2,
+      "price": 15000,
+      "currency": "FCFA",
+      "updatedAt": 1771500507429,
+      "loans": []
+    },
+    {
+      "id": 2,
+      "name": "Office Chair",
+      "category": "Furniture",
+      "quantity": 8,
+      "borrowed": 0,
+      "price": 350,
+      "currency": "FCFA",
+      "updatedAt": 1769709178702,
+      "loans": []
+    },
+    {
+      "id": 3,
+      "name": "Monitor",
+      "category": "Electronics",
+      "quantity": 20,
+      "borrowed": 5,
+      "price": 400,
+      "currency": "FCFA",
+      "updatedAt": 1769709178702,
+      "loans": []
+    },
+    {
+      "id": 1769710421084,
+      "name": "Lotion",
+      "category": "Cosmetics",
+      "quantity": 15,
+      "borrowed": 0,
+      "price": 4000,
+      "currency": "FCFA",
+      "loans": [],
+      "updatedAt": 1769710421275
+    },
+    {
+      "id": 1771498533875,
+      "name": "Lotion",
+      "category": "Cosmetics",
+      "quantity": 10,
+      "borrowed": 0,
+      "price": 4000,
+      "currency": "FCFA",
+      "loans": [],
+      "updatedAt": 1771500507421
+    }
+  ],
+  "history": [
+    {
+      "id": 1771500507401.297,
+      "type": "sell",
+      "itemId": 1771498533875,
+      "quantity": 1,
+      "notes": "",
+      "date": "2026-02-19T11:28:27.401Z"
+    },
+    {
+      "id": 1771500507412.8787,
+      "type": "sell",
+      "itemId": 1771498533875,
+      "quantity": 1,
+      "notes": "",
+      "date": "2026-02-19T11:28:27.412Z"
+    },
+    {
+      "id": 1771500507429.3975,
+      "type": "sell",
+      "itemId": 1,
+      "quantity": 1,
+      "notes": "",
+      "date": "2026-02-19T11:28:27.429Z"
+    }
+  ]
+}
